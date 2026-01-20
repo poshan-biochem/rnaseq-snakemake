@@ -1,4 +1,4 @@
-fastq_dir: "/home/poshan/sequencing_ChoiLab/ChIP-Seq/"
+fastq_dir: "/home/poshan/sequencing_ChoiLab/TT-Seq/"
 outdir: "results/tt-seq/"
 
 references:
@@ -14,10 +14,6 @@ star:
   sort_ram: 32000000000   # ~32 GB
 
 featurecounts:
-  stranded: 0
+  stranded: 2 # NEBNEXT dUTP kit
   extra: "-p -B -C"
-
-deseq2:
-  design: "~ condition"
-  alpha: 0.05
 
