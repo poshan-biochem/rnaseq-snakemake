@@ -1,0 +1,23 @@
+fastq_dir: "/home/poshan/sequencing_ChoiLab/ChIP-Seq/"
+outdir: "results/tt-seq/"
+
+references:
+  star_index: "/home/poshan/star_index/"
+  gtf: "/home/poshan/gencode_plus_spikein.gtf"
+
+threads:
+  fastp: 12
+  star: 12
+  featurecounts: 12
+
+star:
+  sort_ram: 32000000000   # ~32 GB
+
+featurecounts:
+  stranded: 0
+  extra: "-p -B -C"
+
+deseq2:
+  design: "~ condition"
+  alpha: 0.05
+
